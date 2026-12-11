@@ -69,6 +69,7 @@ Customer-Churn/
 │   ├── churn_rate_by_partner.png
 │   └── churn_rate_by_gender.png
 │
+├── .gitignore
 └── README.md
 ```
 
