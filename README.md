@@ -44,7 +44,7 @@ Customer-Churn/
 │       └── Customer-Churn-Cleaned.csv
 │
 ├── notebooks/
-│   └── Customer_churn1.ipynb
+│   └── Customer-churn1.ipynb
 │
 ├── sql/
 │   └── churn-analysis.sql
@@ -69,7 +69,6 @@ Customer-Churn/
 │   ├── churn_rate_by_partner.png
 │   └── churn_rate_by_gender.png
 │
-├── customer_churn.db
 └── README.md
 ```
 
